@@ -133,7 +133,6 @@
     (ok channel-id)
   )
 )
-
 ;; Create a commitment for channel state update
 (define-public (create-commitment
   (channel-id (buff 32))
