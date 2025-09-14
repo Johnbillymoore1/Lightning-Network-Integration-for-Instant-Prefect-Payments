@@ -306,7 +306,6 @@
     (ok true)
   )
 )
-
 ;; Force close channel after timeout
 (define-public (force-close-channel (channel-id (buff 32)))
   (let (
