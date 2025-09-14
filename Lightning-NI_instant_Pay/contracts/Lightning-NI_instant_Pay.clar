@@ -215,7 +215,6 @@
     (ok payment-id)
   )
 )
-
 ;; Fulfill payment with preimage
 (define-public (fulfill-payment
   (channel-id (buff 32))
