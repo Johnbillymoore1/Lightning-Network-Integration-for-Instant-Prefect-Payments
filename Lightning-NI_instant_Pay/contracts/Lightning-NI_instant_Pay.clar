@@ -174,7 +174,6 @@
     (ok commitment-id)
   )
 )
-
 ;; Initiate a Lightning payment
 (define-public (initiate-payment
   (channel-id (buff 32))
