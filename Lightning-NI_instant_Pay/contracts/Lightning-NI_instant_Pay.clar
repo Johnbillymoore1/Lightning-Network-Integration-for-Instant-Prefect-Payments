@@ -270,7 +270,6 @@
     (ok true)
   )
 )
-
 ;; Close channel cooperatively
 (define-public (close-channel
   (channel-id (buff 32))
